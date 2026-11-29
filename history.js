@@ -329,6 +329,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep33_20261128_093311.mp4",
     "thumbnail_file": "thumb_ep33_20261128_093311.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 34,
+    "topic": "Sztuka czułego „nie teraz”: jak odmówić bliskości bez porzucania więzi",
+    "date": "2026-11-29T09:51:01.007638",
+    "duration_sec": 1335.11,
+    "duration_min": 22.25,
+    "video_file": "podcast_ep34_20261129_093525.mp4",
+    "thumbnail_file": "thumb_ep34_20261129_093525.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
