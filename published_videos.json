@@ -338,5 +338,15 @@
     "video_file": "podcast_ep34_20261129_093525.mp4",
     "thumbnail_file": "thumb_ep34_20261129_093525.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 35,
+    "topic": "Sztuka naprawiania ciszy: kiedy „nic nie mówię” zaczyna ranić",
+    "date": "2026-11-30T10:59:17.090172",
+    "duration_sec": 1221.2,
+    "duration_min": 20.35,
+    "video_file": "podcast_ep35_20261130_104355.mp4",
+    "thumbnail_file": "thumb_ep35_20261130_104355.jpg",
+    "platform": "Local"
   }
 ]
