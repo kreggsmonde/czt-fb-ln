@@ -359,6 +359,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep36_20261201_181357.mp4",
     "thumbnail_file": "thumb_ep36_20261201_181357.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 37,
+    "topic": "Sztuka czułej różnicy zdań: jak nie walczyć o rację, tylko o bliskość",
+    "date": "2026-12-02T23:48:18.967047",
+    "duration_sec": 1229.05,
+    "duration_min": 20.48,
+    "video_file": "podcast_ep37_20261202_232909.mp4",
+    "thumbnail_file": "thumb_ep37_20261202_232909.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
