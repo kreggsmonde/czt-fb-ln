@@ -369,6 +369,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep37_20261202_232909.mp4",
     "thumbnail_file": "thumb_ep37_20261202_232909.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 38,
+    "topic": "Sztuka miękkiego wyznaczania granic w miłości: jak powiedzieć „stop”, żeby nie stracić bliskości",
+    "date": "2026-12-04T02:54:08.914087",
+    "duration_sec": 1280.65,
+    "duration_min": 21.34,
+    "video_file": "podcast_ep38_20261204_023806.mp4",
+    "thumbnail_file": "thumb_ep38_20261204_023806.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
