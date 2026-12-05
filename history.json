@@ -378,5 +378,15 @@
     "video_file": "podcast_ep38_20261204_023806.mp4",
     "thumbnail_file": "thumb_ep38_20261204_023806.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 39,
+    "topic": "Sztuka łagodnego tłumaczenia się: jak mówić „nie wiem, ale chcę być blisko”",
+    "date": "2026-12-05T10:14:50.273552",
+    "duration_sec": 1238.8,
+    "duration_min": 20.65,
+    "video_file": "podcast_ep39_20261205_095523.mp4",
+    "thumbnail_file": "thumb_ep39_20261205_095523.jpg",
+    "platform": "Local"
   }
 ]
