@@ -389,6 +389,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep39_20261205_095523.mp4",
     "thumbnail_file": "thumb_ep39_20261205_095523.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 40,
+    "topic": "Sztuka czułego „spóźniam się”: jak wracać do bliskości, gdy coś nie idzie zgodnie z planem",
+    "date": "2026-12-06T09:46:49.633838",
+    "duration_sec": 1207.6,
+    "duration_min": 20.13,
+    "video_file": "podcast_ep40_20261206_093524.mp4",
+    "thumbnail_file": "thumb_ep40_20261206_093524.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
