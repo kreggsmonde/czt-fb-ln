@@ -398,5 +398,15 @@
     "video_file": "podcast_ep40_20261206_093524.mp4",
     "thumbnail_file": "thumb_ep40_20261206_093524.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 41,
+    "topic": "Sztuka czułego odzyskiwania bliskości po rozczarowaniu",
+    "date": "2026-12-07T10:58:59.196737",
+    "duration_sec": 1258.84,
+    "duration_min": 20.98,
+    "video_file": "podcast_ep41_20261207_103917.mp4",
+    "thumbnail_file": "thumb_ep41_20261207_103917.jpg",
+    "platform": "Local"
   }
 ]
