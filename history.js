@@ -409,6 +409,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep41_20261207_103917.mp4",
     "thumbnail_file": "thumb_ep41_20261207_103917.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 42,
+    "topic": "Sztuka czułego domyślania się: jak pytać zamiast zakładać, gdy nie wiemy",
+    "date": "2026-12-08T12:48:05.492461",
+    "duration_sec": 1257.52,
+    "duration_min": 20.96,
+    "video_file": "podcast_ep42_20261208_123117.mp4",
+    "thumbnail_file": "thumb_ep42_20261208_123117.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
