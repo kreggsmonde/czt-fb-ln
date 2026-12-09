@@ -418,5 +418,15 @@
     "video_file": "podcast_ep42_20261208_123117.mp4",
     "thumbnail_file": "thumb_ep42_20261208_123117.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 43,
+    "topic": "Sztuka czułego „zostań”: jak prosić o bliskość, gdy boisz się odrzucenia",
+    "date": "2026-12-09T14:06:34.934822",
+    "duration_sec": 1255.67,
+    "duration_min": 20.93,
+    "video_file": "podcast_ep43_20261209_135056.mp4",
+    "thumbnail_file": "thumb_ep43_20261209_135056.jpg",
+    "platform": "Local"
   }
 ]
