@@ -429,6 +429,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep43_20261209_135056.mp4",
     "thumbnail_file": "thumb_ep43_20261209_135056.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 44,
+    "topic": "Sztuka czułego „nie jestem twoim wrogiem”: jak rozbrajać napięcie w związku",
+    "date": "2026-12-10T16:25:20.075718",
+    "duration_sec": 1311.01,
+    "duration_min": 21.85,
+    "video_file": "podcast_ep44_20261210_160455.mp4",
+    "thumbnail_file": "thumb_ep44_20261210_160455.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
