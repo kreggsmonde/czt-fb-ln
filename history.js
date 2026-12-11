@@ -439,6 +439,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep44_20261210_160455.mp4",
     "thumbnail_file": "thumb_ep44_20261210_160455.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 45,
+    "topic": "Sztuka miękkiego nazywania dystansu: jak przerywać narastającą chłodność",
+    "date": "2026-12-11T17:37:13.124658",
+    "duration_sec": 1217.82,
+    "duration_min": 20.3,
+    "video_file": "podcast_ep45_20261211_171657.mp4",
+    "thumbnail_file": "thumb_ep45_20261211_171657.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
