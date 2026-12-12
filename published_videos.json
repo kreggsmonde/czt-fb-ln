@@ -448,5 +448,15 @@
     "video_file": "podcast_ep45_20261211_171657.mp4",
     "thumbnail_file": "thumb_ep45_20261211_171657.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 46,
+    "topic": "Sztuka czułego „powiedz mi, jak mam cię usłyszeć”: proszenie o język w miłości",
+    "date": "2026-12-12T16:30:56.924335",
+    "duration_sec": 1278.32,
+    "duration_min": 21.31,
+    "video_file": "podcast_ep46_20261212_161123.mp4",
+    "thumbnail_file": "thumb_ep46_20261212_161123.jpg",
+    "platform": "Local"
   }
 ]
