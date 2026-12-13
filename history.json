@@ -458,5 +458,15 @@
     "video_file": "podcast_ep46_20261212_161123.mp4",
     "thumbnail_file": "thumb_ep46_20261212_161123.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 47,
+    "topic": "Sztuka czułego wyjaśniania milczenia: co naprawdę znaczy „nic”",
+    "date": "2026-12-13T15:28:07.619969",
+    "duration_sec": 1248.28,
+    "duration_min": 20.8,
+    "video_file": "podcast_ep47_20261213_150950.mp4",
+    "thumbnail_file": "thumb_ep47_20261213_150950.jpg",
+    "platform": "Local"
   }
 ]
