@@ -469,6 +469,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep47_20261213_150950.mp4",
     "thumbnail_file": "thumb_ep47_20261213_150950.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 48,
+    "topic": "Sztuka miękkiego proszenia o „zaopiekowanie”: kiedy słowa nie wystarczają",
+    "date": "2026-12-14T16:50:31.735501",
+    "duration_sec": 1295.91,
+    "duration_min": 21.6,
+    "video_file": "podcast_ep48_20261214_163026.mp4",
+    "thumbnail_file": "thumb_ep48_20261214_163026.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
