@@ -479,6 +479,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep48_20261214_163026.mp4",
     "thumbnail_file": "thumb_ep48_20261214_163026.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 49,
+    "topic": "Sztuka czułego dźwigania napięcia: jak wracać do więzi, gdy w środku gotuje",
+    "date": "2026-12-15T21:16:22.146691",
+    "duration_sec": 1228.09,
+    "duration_min": 20.47,
+    "video_file": "podcast_ep49_20261215_205656.mp4",
+    "thumbnail_file": "thumb_ep49_20261215_205656.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
