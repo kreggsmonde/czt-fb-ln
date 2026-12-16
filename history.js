@@ -489,6 +489,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep49_20261215_205656.mp4",
     "thumbnail_file": "thumb_ep49_20261215_205656.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 50,
+    "topic": "Sztuka czułego „wracam”: jak wracać do więzi po dłuższej przerwie",
+    "date": "2026-12-16T13:17:33.888607",
+    "duration_sec": 1287.49,
+    "duration_min": 21.46,
+    "video_file": "podcast_ep50_20261216_125704.mp4",
+    "thumbnail_file": "thumb_ep50_20261216_125704.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
