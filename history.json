@@ -498,5 +498,15 @@
     "video_file": "podcast_ep50_20261216_125704.mp4",
     "thumbnail_file": "thumb_ep50_20261216_125704.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 51,
+    "topic": "Sztuka czułego odzyskiwania bliskości po emocjonalnym oddaleniu: kiedy „kocham” jest, ale kontakt znika",
+    "date": "2026-12-17T08:10:59.327776",
+    "duration_sec": 1255.19,
+    "duration_min": 20.92,
+    "video_file": "podcast_ep51_20261217_075223.mp4",
+    "thumbnail_file": "thumb_ep51_20261217_075223.jpg",
+    "platform": "Local"
   }
 ]
