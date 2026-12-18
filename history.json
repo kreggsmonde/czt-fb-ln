@@ -508,5 +508,15 @@
     "video_file": "podcast_ep51_20261217_075223.mp4",
     "thumbnail_file": "thumb_ep51_20261217_075223.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 52,
+    "topic": "Sztuka czułego odraczania: jak powiedzieć „później”, gdy teraz boli",
+    "date": "2026-12-18T07:42:26.344265",
+    "duration_sec": 1294.71,
+    "duration_min": 21.58,
+    "video_file": "podcast_ep52_20261218_072649.mp4",
+    "thumbnail_file": "thumb_ep52_20261218_072649.jpg",
+    "platform": "Local"
   }
 ]
