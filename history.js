@@ -519,6 +519,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep52_20261218_072649.mp4",
     "thumbnail_file": "thumb_ep52_20261218_072649.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 53,
+    "topic": "Sztuka czułego „ja to widzę inaczej”: jak rozmawiać, gdy macie inne prawdy",
+    "date": "2026-12-19T07:24:12.265059",
+    "duration_sec": 1195.16,
+    "duration_min": 19.92,
+    "video_file": "podcast_ep53_20261219_070918.mp4",
+    "thumbnail_file": "thumb_ep53_20261219_070918.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
