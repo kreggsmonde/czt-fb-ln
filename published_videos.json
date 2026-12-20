@@ -528,5 +528,15 @@
     "video_file": "podcast_ep53_20261219_070918.mp4",
     "thumbnail_file": "thumb_ep53_20261219_070918.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 54,
+    "topic": "Sztuka czułego proszenia o obecność: kiedy mówisz „zostań ze mną” zamiast „zrozum mnie”",
+    "date": "2026-12-20T07:29:49.751190",
+    "duration_sec": 1284.42,
+    "duration_min": 21.41,
+    "video_file": "podcast_ep54_20261220_071655.mp4",
+    "thumbnail_file": "thumb_ep54_20261220_071655.jpg",
+    "platform": "Local"
   }
 ]
