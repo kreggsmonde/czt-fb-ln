@@ -538,5 +538,15 @@
     "video_file": "podcast_ep54_20261220_071655.mp4",
     "thumbnail_file": "thumb_ep54_20261220_071655.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 55,
+    "topic": "Sztuka czułego przepraszania, które naprawdę leczy",
+    "date": "2026-12-21T08:16:41.881906",
+    "duration_sec": 1280.7,
+    "duration_min": 21.34,
+    "video_file": "podcast_ep55_20261221_080043.mp4",
+    "thumbnail_file": "thumb_ep55_20261221_080043.jpg",
+    "platform": "Local"
   }
 ]
