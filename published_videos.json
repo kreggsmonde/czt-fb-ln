@@ -548,5 +548,15 @@
     "video_file": "podcast_ep55_20261221_080043.mp4",
     "thumbnail_file": "thumb_ep55_20261221_080043.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 56,
+    "topic": "Sztuka czułego „nie do końca”: jak korygować siebie, zanim zranisz bliskość",
+    "date": "2026-12-22T08:20:05.156478",
+    "duration_sec": 1291.36,
+    "duration_min": 21.52,
+    "video_file": "podcast_ep56_20261222_080740.mp4",
+    "thumbnail_file": "thumb_ep56_20261222_080740.jpg",
+    "platform": "Local"
   }
 ]
