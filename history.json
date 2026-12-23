@@ -558,5 +558,15 @@
     "video_file": "podcast_ep56_20261222_080740.mp4",
     "thumbnail_file": "thumb_ep56_20261222_080740.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 57,
+    "topic": "Sztuka czułego dopytywania o intencje: kiedy „to na pewno przeciwko mnie” zamienia się w więź",
+    "date": "2026-12-23T08:18:13.305679",
+    "duration_sec": 1218.08,
+    "duration_min": 20.3,
+    "video_file": "podcast_ep57_20261223_075905.mp4",
+    "thumbnail_file": "thumb_ep57_20261223_075905.jpg",
+    "platform": "Local"
   }
 ]
