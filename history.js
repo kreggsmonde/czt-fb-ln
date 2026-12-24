@@ -569,6 +569,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep57_20261223_075905.mp4",
     "thumbnail_file": "thumb_ep57_20261223_075905.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 58,
+    "topic": "Sztuka czułego domykania: jak wracać do rozmowy, kiedy temat sam się urwał",
+    "date": "2026-12-24T08:14:42.258976",
+    "duration_sec": 1269.95,
+    "duration_min": 21.17,
+    "video_file": "podcast_ep58_20261224_075933.mp4",
+    "thumbnail_file": "thumb_ep58_20261224_075933.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
