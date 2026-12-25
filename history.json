@@ -578,5 +578,15 @@
     "video_file": "podcast_ep58_20261224_075933.mp4",
     "thumbnail_file": "thumb_ep58_20261224_075933.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 59,
+    "topic": "Sztuka czułego nazywania: jak mówić „to mnie boli” bez obrony i ataku",
+    "date": "2026-12-25T08:27:30.054200",
+    "duration_sec": 1246.12,
+    "duration_min": 20.77,
+    "video_file": "podcast_ep59_20261225_081605.mp4",
+    "thumbnail_file": "thumb_ep59_20261225_081605.jpg",
+    "platform": "Local"
   }
 ]
