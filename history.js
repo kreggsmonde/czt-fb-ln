@@ -589,6 +589,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep59_20261225_081605.mp4",
     "thumbnail_file": "thumb_ep59_20261225_081605.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 60,
+    "topic": "Sztuka czułego „niedopasowania”: gdy bliskość nie przychodzi w tym samym rytmie",
+    "date": "2026-12-26T08:11:46.641378",
+    "duration_sec": 1280.58,
+    "duration_min": 21.34,
+    "video_file": "podcast_ep60_20261226_075511.mp4",
+    "thumbnail_file": "thumb_ep60_20261226_075511.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
