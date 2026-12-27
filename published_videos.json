@@ -598,5 +598,15 @@
     "video_file": "podcast_ep60_20261226_075511.mp4",
     "thumbnail_file": "thumb_ep60_20261226_075511.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 61,
+    "topic": "Sztuka czułego domykania kłótni: jak wrócić do więzi, zamiast zostawić ją w zawieszeniu",
+    "date": "2026-12-27T08:12:04.951051",
+    "duration_sec": 1233.01,
+    "duration_min": 20.55,
+    "video_file": "podcast_ep61_20261227_075600.mp4",
+    "thumbnail_file": "thumb_ep61_20261227_075600.jpg",
+    "platform": "Local"
   }
 ]
