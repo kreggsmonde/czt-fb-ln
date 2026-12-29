@@ -618,5 +618,15 @@
     "video_file": "podcast_ep62_20261228_085748.mp4",
     "thumbnail_file": "thumb_ep62_20261228_085748.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 63,
+    "topic": "Sztuka czułego „potrzebuję dystansu”: jak zrobić miejsce, żeby związek nie rósł w napięcie",
+    "date": "2026-12-29T09:15:31.582065",
+    "duration_sec": 1355.82,
+    "duration_min": 22.6,
+    "video_file": "podcast_ep63_20261229_085440.mp4",
+    "thumbnail_file": "thumb_ep63_20261229_085440.jpg",
+    "platform": "Local"
   }
 ]
