@@ -629,6 +629,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep63_20261229_085440.mp4",
     "thumbnail_file": "thumb_ep63_20261229_085440.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 64,
+    "topic": "Sztuka czułego „nie zgadzam się”: jak zatrzymać eskalację, zanim zaboli",
+    "date": "2026-12-30T09:02:25.951383",
+    "duration_sec": 1269.23,
+    "duration_min": 21.15,
+    "video_file": "podcast_ep64_20261230_084637.mp4",
+    "thumbnail_file": "thumb_ep64_20261230_084637.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
