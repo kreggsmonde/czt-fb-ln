@@ -639,6 +639,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep64_20261230_084637.mp4",
     "thumbnail_file": "thumb_ep64_20261230_084637.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 65,
+    "topic": "Sztuka czułego „muszę to przegadać”: jak wracać do trudnych tematów bez nacisku i wycofania",
+    "date": "2026-12-31T08:58:19.225211",
+    "duration_sec": 1228.69,
+    "duration_min": 20.48,
+    "video_file": "podcast_ep65_20261231_084321.mp4",
+    "thumbnail_file": "thumb_ep65_20261231_084321.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
