@@ -648,5 +648,15 @@
     "video_file": "podcast_ep65_20261231_084321.mp4",
     "thumbnail_file": "thumb_ep65_20261231_084321.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 66,
+    "topic": "Sztuka czułej przerwy: jak powiedzieć „potrzebuję chwili”, żeby nie stracić bliskości",
+    "date": "2027-01-01T09:14:32.116278",
+    "duration_sec": 1300.5,
+    "duration_min": 21.67,
+    "video_file": "podcast_ep66_20270101_085916.mp4",
+    "thumbnail_file": "thumb_ep66_20270101_085916.jpg",
+    "platform": "Local"
   }
 ]
