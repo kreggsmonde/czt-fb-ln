@@ -659,6 +659,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep66_20270101_085916.mp4",
     "thumbnail_file": "thumb_ep66_20270101_085916.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 67,
+    "topic": "Sztuka czułego proszenia o wsparcie, kiedy jesteś „w środku załamania”",
+    "date": "2027-01-02T08:53:11.615163",
+    "duration_sec": 1224.99,
+    "duration_min": 20.42,
+    "video_file": "podcast_ep67_20270102_083826.mp4",
+    "thumbnail_file": "thumb_ep67_20270102_083826.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
